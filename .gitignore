@@ -1,0 +1,15 @@
+/.lab/
+*.exe
+*.dcu
+*.fdb
+*.local
+*.env
+.env*
+__history/
+__recovery/
+*.sqlite*
+*.log
+*.key
+*.pem
+*.dproj.local
+*.identcache
