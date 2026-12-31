@@ -1,0 +1,15 @@
+# Histórico da PoC 3
+
+A extração preserva autores, datas e mensagens. A nova árvore inclui as duas migrações SQL e exclui o restante do ERP. A mudança de árvore e de ancestralidade gera novos hashes. Os identificadores citados na homologação pertencem ao ERP.
+
+| ERP | Repositório independente | Alteração |
+|---|---|---|
+| [71210c0](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/71210c0379f6fd635b26db79c6d2d0f68589b182) | [67fc027](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/67fc02754f09fcd0ec052f9ee01ba77541deb28a) | Inicia PoC 3 com consulta privada de pedidos via Telegram, n8n, Horse e Firebird |
+| [c688d6a](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/c688d6aeb5390f382092591316d76bef7d02e6af) | [6556c85](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/6556c85e8fffc97af862b2160de314b1501f499a) | Registra dependências FireDAC na inicialização da API de pedidos |
+| [e85faa5](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/e85faa57295508124840c16e4237d4d5e0d3eda3) | [f9e7534](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/f9e75346b139d05e7ed4a4d58d011e6d2898fd50) | Prepara homologação local da PoC 3 com Telegram, isolamento de pedidos e recuperação |
+| [d7be8f5](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/d7be8f5d5be5f361b105d2274f900f83ccfe1c40) | [9c2b91a](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/9c2b91abb69c5a6f8c5bf0cb52f66ea32b4b1c54) | Registra no Telegram as consultas 127 a 129 da PoC 3 |
+| [19b4127](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/19b4127a3b9b65b348ab1720bd9ad9c04ed1b784) | [81357ad](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/81357ad539f2e1e13c083be3b68b43297077aab5) | Registra falha controlada e recuperacao pelo Telegram na PoC 3 |
+| [391d232](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/391d2325045f4efdf0a74c853e8bb6c9c7c1c146) | [2cceff0](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/2cceff05fbf7c3ed6626d995475a493694e8a10c) | Revisa isolamento do laboratorio, credenciais e testes da PoC 3 |
+| [20c832e](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/20c832e9fa7235fae7a8e818742e871c50fc36ed) | [62ccf13](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/62ccf13b8dbd1beb1f67a50b41c2edd3be21bcaf) | Documenta rodada final do Telegram com o iniciador revisado |
+| [835ffdf](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/835ffdfd5d8926679e101a18db40de6a03f4b0bb) | [7f2c63b](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/7f2c63be00d69f012a98c7c2fdac7aea8645c0be) | Prepara notas locais da PoC 3 v1.0.0 |
+| [1d959c7](https://github.com/sidartaoss/erp-gestao-empresarial-delphi/commit/1d959c73c1ed056b2b96271a17435389568a91db) | [4f26ddf](https://github.com/sidartaoss/consulta-pedidos-telegram-delphi/commit/4f26ddffa83b2b9473934e33693ca13484121314) | Normaliza quebras de linha no JavaScript exportado pelo workflow |
